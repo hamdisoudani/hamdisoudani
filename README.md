@@ -2,25 +2,17 @@
 
 <img src="./assets/hero.svg" alt="Hamdi Soudani — Applied AI Evaluations, Autonomous Agents and Offensive Security" width="100%" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hamdisoudani-0B100E?style=flat-square&logo=linkedin&logoColor=34F5A5)](https://www.linkedin.com/in/hamdisoudani/)
-[![Site](https://img.shields.io/badge/Site-pyvren.com-0B100E?style=flat-square&logo=googlechrome&logoColor=34F5A5)](https://pyvren.com)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-MRDEDA_Top_1%25-0B100E?style=flat-square&logo=tryhackme&logoColor=34F5A5)](https://tryhackme.com/p/MRDEDA)
-[![B2B Menu](https://img.shields.io/badge/B2B-Engineering_Menu-0B100E?style=flat-square)](https://hamdisoudani.github.io/b2b-engineering-menu/)
-[![Email](https://img.shields.io/badge/Email-hamdi%40akarouter.dev-0B100E?style=flat-square&logo=gmail&logoColor=34F5A5)](mailto:hamdi@akarouter.dev)
+<p align="center">
+  <a href="https://www.linkedin.com/in/hamdisoudani/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://pyvren.com"><b>pyvren.com</b></a> &nbsp;·&nbsp;
+  <a href="https://tryhackme.com/p/MRDEDA"><b>TryHackMe</b></a> &nbsp;·&nbsp;
+  <a href="https://hamdisoudani.github.io/b2b-engineering-menu/"><b>B2B menu</b></a> &nbsp;·&nbsp;
+  <a href="mailto:hamdi@akarouter.dev"><b>Email</b></a>
+</p>
+
+<p align="center"><sub>Arabic (native) · English (professional) · French (working)</sub></p>
 
 </div>
-
-```console
-$ whoami
-hamdi soudani — applied AI evaluations × autonomous agents × offensive security
-
-$ cat /etc/operator
-base        Gabès, Tunisia (UTC+1) · remote, worldwide
-education   M.Sc. Computer Systems & Networks Security
-track       6+ years shipping · 8 commercial platforms · 99.9% uptime
-offense     TryHackMe Top 1% (61 rooms, Platinum League) · CTF Top 4 / 40+ teams
-languages   Arabic (native) · English (professional) · French (working)
-```
 
 ## `$ ./console --live`
 
