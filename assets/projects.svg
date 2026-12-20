@@ -1,0 +1,71 @@
+<svg width="1200" height="640" viewBox="0 0 1200 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flagship systems: Anvil, OpenHarness, MASTER-PFE, BeeNet, Nous-Pool and upstream open-source PRs">
+  <style>text { font-family: -apple-system,'Segoe UI',Helvetica,Arial,sans-serif; }</style>
+  <rect width="1200" height="640" rx="18" fill="#060908"/>
+  
+    <g>
+      <rect x="32" y="32" width="552" height="176" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <text x="60" y="80" font-size="15" fill="#55645B">▸</text>
+      <text x="84" y="82" font-size="25" font-weight="700" fill="#34F5A5">Anvil</text>
+      <rect x="464" y="58" width="92" height="30" rx="15" fill="#0B100E" stroke="#1E2A24"/>
+      <circle cx="482" cy="73" r="5" fill="#00ADD8"/>
+      <text x="496" y="78" font-size="13.5" fill="#8A968F">Go</text>
+      <text x="60" y="124" font-size="16" fill="#8A968F">Event-sourced autonomous agent engine that never loses</text>
+      <text x="60" y="150" font-size="16" fill="#8A968F">state across crashes, disconnects or timeouts.</text>
+      <text x="60" y="184" font-size="13.5" fill="#55645B">Go · SSE · React · Docker</text>
+    </g>
+    <g>
+      <rect x="608" y="32" width="552" height="176" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <text x="636" y="80" font-size="15" fill="#55645B">▸</text>
+      <text x="660" y="82" font-size="25" font-weight="700" fill="#34F5A5">OpenHarness</text>
+      <rect x="1040" y="58" width="92" height="30" rx="15" fill="#0B100E" stroke="#1E2A24"/>
+      <circle cx="1058" cy="73" r="5" fill="#DEA584"/>
+      <text x="1072" y="78" font-size="13.5" fill="#8A968F">Rust</text>
+      <text x="636" y="124" font-size="16" fill="#8A968F">Pluggable coding-agent harness: Ratatui terminal TUI</text>
+      <text x="636" y="150" font-size="16" fill="#8A968F">+ Tauri desktop IDE, two lockstep front-ends.</text>
+      <text x="636" y="184" font-size="13.5" fill="#55645B">Rust · Ratatui · Tauri v2</text>
+    </g>
+    <g>
+      <rect x="32" y="228" width="552" height="176" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <text x="60" y="276" font-size="15" fill="#55645B">▸</text>
+      <text x="84" y="278" font-size="25" font-weight="700" fill="#34F5A5">MASTER-PFE</text>
+      <rect x="464" y="254" width="92" height="30" rx="15" fill="#0B100E" stroke="#1E2A24"/>
+      <circle cx="482" cy="269" r="5" fill="#E3B341"/>
+      <text x="496" y="274" font-size="13.5" fill="#8A968F">Python</text>
+      <text x="60" y="320" font-size="16" fill="#8A968F">Prompt-injection defense research: 0.08 ms regex</text>
+      <text x="60" y="346" font-size="16" fill="#8A968F">pre-filter + Nemotron classifier, κ = 0.904 eval.</text>
+      <text x="60" y="380" font-size="13.5" fill="#55645B">Python · LangGraph · MCP</text>
+    </g>
+    <g>
+      <rect x="608" y="228" width="552" height="176" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <text x="636" y="276" font-size="15" fill="#55645B">▸</text>
+      <text x="660" y="278" font-size="25" font-weight="700" fill="#34F5A5">BeeNet</text>
+      <rect x="1040" y="254" width="92" height="30" rx="15" fill="#0B100E" stroke="#1E2A24"/>
+      <circle cx="1058" cy="269" r="5" fill="#2F81F7"/>
+      <text x="1072" y="274" font-size="13.5" fill="#8A968F">TypeScript</text>
+      <text x="636" y="320" font-size="16" fill="#8A968F">Agentic RAG platform, plan → research → chat,</text>
+      <text x="636" y="346" font-size="16" fill="#8A968F">behind a hardened NestJS proxy.</text>
+      <text x="636" y="380" font-size="13.5" fill="#55645B">LangGraph · NestJS · Next.js</text>
+    </g>
+    <g>
+      <rect x="32" y="424" width="552" height="176" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <text x="60" y="472" font-size="15" fill="#55645B">▸</text>
+      <text x="84" y="474" font-size="25" font-weight="700" fill="#34F5A5">Nous-Pool</text>
+      <rect x="464" y="450" width="92" height="30" rx="15" fill="#0B100E" stroke="#1E2A24"/>
+      <circle cx="482" cy="465" r="5" fill="#E3B341"/>
+      <text x="496" y="470" font-size="13.5" fill="#8A968F">Python</text>
+      <text x="60" y="516" font-size="16" fill="#8A968F">OpenAI-compatible LLM gateway: healthy-pool routing,</text>
+      <text x="60" y="542" font-size="16" fill="#8A968F">token refresh, per-key rate limits, admin dashboard.</text>
+      <text x="60" y="576" font-size="13.5" fill="#55645B">FastAPI · React · Vite</text>
+    </g>
+    <g>
+      <rect x="608" y="424" width="552" height="176" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <text x="636" y="472" font-size="15" fill="#55645B">▸</text>
+      <text x="660" y="474" font-size="25" font-weight="700" fill="#34F5A5">Upstream</text>
+      <rect x="1040" y="450" width="92" height="30" rx="15" fill="#0B100E" stroke="#1E2A24"/>
+      <circle cx="1058" cy="465" r="5" fill="#34F5A5"/>
+      <text x="1072" y="470" font-size="13.5" fill="#8A968F">OSS</text>
+      <text x="636" y="516" font-size="16" fill="#8A968F">Portkey gateway #1862 — Bedrock cachePoint fix.</text>
+      <text x="636" y="542" font-size="16" fill="#8A968F">joule-profiler #89 — RAPL overhead attribution.</text>
+      <text x="636" y="576" font-size="13.5" fill="#55645B">open PRs · upstream</text>
+    </g>
+</svg>

@@ -22,19 +22,17 @@ offense     TryHackMe Top 1% (61 rooms, Platinum League) · CTF Top 4 / 40+ team
 languages   Arabic (native) · English (professional) · French (working)
 ```
 
-## `$ ./proof --metrics`
+## `$ ./console --live`
 
-<img src="./assets/metrics.svg" alt="κ = 0.904 inter-judge agreement · 93% RAG Hit@5, 0.933 MRR · 100% precision on a 50-vector OWASP LLM red-team suite · −20% latency, −22% tokens" width="100%" />
+<img src="./assets/console.svg" alt="Operator console: 1,225 contributions in 12 months, 44 public repos, 109 active days, contribution heatmap, core technologies and language breakdown" width="100%" />
+
+<img src="./assets/habits.svg" alt="Isometric contribution city and proof rings: κ 0.904 judge agreement, 93% RAG Hit@5, 100% red-team precision, 0.933 MRR" width="100%" />
 
 ## `$ ls ~/flagship-systems`
 
-| System | What it does | Stack |
-| :--- | :--- | :--- |
-| **[Anvil](https://github.com/hamdisoudani/anvil)** | Event-sourced autonomous agent engine that never loses state across crashes, disconnects or timeouts — real HTTP+SSE transport with a co-evolved React SDK | `Go` `SSE` `React` |
-| **[OpenHarness](https://github.com/hamdisoudani/OpenHarness)** | Pluggable coding-agent harness with two lockstep front-ends: a Ratatui terminal TUI and a Tauri desktop IDE | `Rust` `Ratatui` `Tauri v2` |
-| **[MASTER-PFE](https://github.com/hamdisoudani/MASTER-PFE)** | Master's research suite on prompt-injection defense — 0.08 ms regex pre-filter + Nemotron semantic classifier, evaluated at κ = 0.904 | `Python` `LangGraph` `MCP` |
-| **[BeeNet](https://github.com/hamdisoudani/BeeNet)** | Agentic RAG platform running a resilient `plan → research → chat` pipeline behind a hardened NestJS proxy | `LangGraph` `NestJS` `Next.js` |
-| **[Nous-Pool](https://github.com/hamdisoudani/nous-pool)** | OpenAI-compatible LLM gateway — healthy-pool routing, automatic token refresh, per-key rate limiting, admin dashboard | `FastAPI` `React` |
+<img src="./assets/projects.svg" alt="Flagship systems: Anvil, OpenHarness, MASTER-PFE, BeeNet, Nous-Pool, upstream OSS" width="100%" />
+
+[Anvil](https://github.com/hamdisoudani/anvil) · [OpenHarness](https://github.com/hamdisoudani/OpenHarness) · [MASTER-PFE](https://github.com/hamdisoudani/MASTER-PFE) · [BeeNet](https://github.com/hamdisoudani/BeeNet) · [Nous-Pool](https://github.com/hamdisoudani/nous-pool)
 
 ## `$ git log --upstream`
 
