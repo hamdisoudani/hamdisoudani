@@ -1,0 +1,94 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hamdi Soudani — Applied AI Evaluations, Autonomous Agents and Offensive Security">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060908"/>
+      <stop offset="0.55" stop-color="#0B100E"/>
+      <stop offset="1" stop-color="#07110C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#34F5A5" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#34F5A5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#34F5A5" stroke-opacity="0.045"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="398" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace; }
+    .fade { opacity: 0; animation: fade .8s ease forwards; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; }
+    .d3 { animation-delay: .55s; } .d4 { animation-delay: .75s; }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 0%,55% { opacity: 1; } 56%,100% { opacity: 0; } }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+    .sweep { transform-origin: 978px 196px; animation: sweep 7s linear infinite; }
+    @keyframes sweep { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .scan { animation: scan 9s linear infinite; }
+    @keyframes scan { from { transform: translateY(-60px); } to { transform: translateY(460px); } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+    <rect width="1200" height="400" fill="url(#glow)"/>
+    <rect class="scan" x="0" y="0" width="1200" height="42" fill="#34F5A5" opacity="0.035"/>
+
+    <!-- top bar -->
+    <line x1="0" y1="52" x2="1200" y2="52" stroke="#1E2A24"/>
+    <circle cx="34" cy="26" r="6" fill="#55645B"/>
+    <circle cx="56" cy="26" r="6" fill="#FFB454" opacity="0.85"/>
+    <circle cx="78" cy="26" r="6" fill="#34F5A5"/>
+    <text x="102" y="31" font-size="14" fill="#8A968F">hamdi@operator: ~/profile — zsh</text>
+    <circle class="pulse" cx="918" cy="26" r="5" fill="#34F5A5"/>
+    <text x="934" y="31" font-size="13" letter-spacing="2" fill="#34F5A5">ONLINE</text>
+    <text x="1166" y="31" font-size="13" fill="#8A968F" text-anchor="end">GABÈS, TN · UTC+1</text>
+
+    <!-- corner brackets -->
+    <path d="M18 78 V64 a6 6 0 0 1 6-6 h14" fill="none" stroke="#34F5A5" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M1162 342 h14 a6 6 0 0 1 6 6 v14" fill="none" stroke="#34F5A5" stroke-opacity="0.55" stroke-width="2"/>
+
+    <!-- left: identity -->
+    <text x="64" y="112" font-size="15" letter-spacing="3" fill="#FFB454">// APPLIED AI EVALUATIONS × OFFENSIVE SECURITY</text>
+    <text x="60" y="188" font-size="82" font-weight="700" letter-spacing="1" fill="#E9F2EC">HAMDI <tspan fill="#34F5A5">SOUDANI</tspan></text>
+    <text x="64" y="234" font-size="24" fill="#E9F2EC">I build autonomous agents — <tspan fill="#FFB454">then I break them.</tspan></text>
+    <text x="64" y="268" font-size="16" fill="#8A968F">Agent harnesses · LLM evals &amp; red-teaming · production backends</text>
+    <text x="64" y="292" font-size="16" fill="#8A968F">that survive contact with reality.</text>
+
+    <g font-size="13.5">
+      <rect x="64" y="318" width="292" height="34" rx="8" fill="#0D120F" stroke="#1E2A24"/>
+      <text x="80" y="340" fill="#8A968F">M.Sc. COMPUTER SYSTEMS SECURITY</text>
+      <rect x="370" y="318" width="196" height="34" rx="8" fill="#0D120F" stroke="#1E2A24"/>
+      <text x="386" y="340" fill="#8A968F">TRYHACKME <tspan fill="#34F5A5" font-weight="700">TOP 1%</tspan></text>
+      <rect x="580" y="318" width="196" height="34" rx="8" fill="#0D120F" stroke="#1E2A24"/>
+      <text x="596" y="340" fill="#8A968F">6+ YRS SHIPPING PROD</text>
+    </g>
+
+    <!-- right: radar / readout -->
+    <g>
+      <rect x="812" y="82" width="332" height="270" rx="14" fill="#0D120F" fill-opacity="0.72" stroke="#1E2A24"/>
+      <text x="836" y="110" font-size="12" letter-spacing="3" fill="#55645B">THREAT MODEL // LIVE</text>
+      <circle cx="978" cy="196" r="62" fill="none" stroke="#1E2A24"/>
+      <circle cx="978" cy="196" r="42" fill="none" stroke="#1E2A24"/>
+      <circle cx="978" cy="196" r="22" fill="none" stroke="#34F5A5" stroke-opacity="0.35"/>
+      <line x1="916" y1="196" x2="1040" y2="196" stroke="#1E2A24"/>
+      <line x1="978" y1="134" x2="978" y2="258" stroke="#1E2A24"/>
+      <g class="sweep">
+        <path d="M978 196 L978 134 A62 62 0 0 1 1022 152 Z" fill="#34F5A5" opacity="0.16"/>
+        <line x1="978" y1="196" x2="978" y2="134" stroke="#34F5A5" stroke-width="2"/>
+      </g>
+      <circle class="pulse" cx="1006" cy="168" r="4" fill="#FFB454"/>
+      <circle cx="950" cy="224" r="3.5" fill="#34F5A5"/>
+      <circle cx="1018" cy="228" r="3" fill="#34F5A5" opacity="0.7"/>
+      <text x="978" y="203" font-size="17" font-weight="700" fill="#E9F2EC" text-anchor="middle">HS</text>
+      <line x1="836" y1="282" x2="1120" y2="282" stroke="#1E2A24"/>
+      <text x="836" y="306" font-size="13" fill="#8A968F">eval κ <tspan fill="#34F5A5" font-weight="700">0.904</tspan></text>
+      <text x="952" y="306" font-size="13" fill="#8A968F">rag <tspan fill="#34F5A5" font-weight="700">93%</tspan></text>
+      <text x="1042" y="306" font-size="13" fill="#8A968F">precision <tspan fill="#34F5A5" font-weight="700">100%</tspan></text>
+      <text x="836" y="332" font-size="13" fill="#55645B">$ ./run --adversarial</text>
+      <rect class="blink" x="1012" y="320" width="9" height="16" fill="#34F5A5"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="398" rx="18" fill="none" stroke="#1E2A24" stroke-width="2"/>
+</svg>

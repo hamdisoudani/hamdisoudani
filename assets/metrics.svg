@@ -1,0 +1,37 @@
+<svg width="1200" height="180" viewBox="0 0 1200 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Proof metrics: kappa 0.904, 93 percent RAG Hit at 5, 100 percent red-team precision, minus 20 percent latency and minus 22 percent tokens">
+  <style>text { font-family: ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace; }</style>
+  <rect width="1200" height="180" rx="18" fill="#060908"/>
+  
+    <g>
+      <rect x="24" y="24" width="270" height="132" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <path d="M24 44 v-8 a12 12 0 0 1 12-12 h8" fill="none" stroke="#34F5A5" stroke-opacity="0.6" stroke-width="2"/>
+      <text x="48" y="58" font-size="12" letter-spacing="2.5" fill="#FFB454">// EVAL AGREEMENT</text>
+      <text x="48" y="102" font-size="32" font-weight="700" fill="#E9F2EC">κ = 0.904</text>
+      <text x="48" y="128" font-size="13.5" fill="#8A968F">dual independent 70B</text>
+      <text x="48" y="148" font-size="13.5" fill="#55645B">LLM judges, Cohen's kappa</text>
+    </g>
+    <g>
+      <rect x="318" y="24" width="270" height="132" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <path d="M318 44 v-8 a12 12 0 0 1 12-12 h8" fill="none" stroke="#34F5A5" stroke-opacity="0.6" stroke-width="2"/>
+      <text x="342" y="58" font-size="12" letter-spacing="2.5" fill="#FFB454">// RETRIEVAL</text>
+      <text x="342" y="102" font-size="32" font-weight="700" fill="#E9F2EC">93% Hit@5</text>
+      <text x="342" y="128" font-size="13.5" fill="#8A968F">HyDE + pgvector RAG</text>
+      <text x="342" y="148" font-size="13.5" fill="#55645B">0.933 MRR</text>
+    </g>
+    <g>
+      <rect x="612" y="24" width="270" height="132" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <path d="M612 44 v-8 a12 12 0 0 1 12-12 h8" fill="none" stroke="#34F5A5" stroke-opacity="0.6" stroke-width="2"/>
+      <text x="636" y="58" font-size="12" letter-spacing="2.5" fill="#FFB454">// RED TEAM</text>
+      <text x="636" y="102" font-size="32" font-weight="700" fill="#E9F2EC">100%</text>
+      <text x="636" y="128" font-size="13.5" fill="#8A968F">precision, 50-vector suite</text>
+      <text x="636" y="148" font-size="13.5" fill="#55645B">OWASP LLM · 0 false positives</text>
+    </g>
+    <g>
+      <rect x="906" y="24" width="270" height="132" rx="14" fill="#0D120F" stroke="#1E2A24"/>
+      <path d="M906 44 v-8 a12 12 0 0 1 12-12 h8" fill="none" stroke="#34F5A5" stroke-opacity="0.6" stroke-width="2"/>
+      <text x="930" y="58" font-size="12" letter-spacing="2.5" fill="#FFB454">// EFFICIENCY</text>
+      <text x="930" y="102" font-size="32" font-weight="700" fill="#E9F2EC">−20% / −22%</text>
+      <text x="930" y="128" font-size="13.5" fill="#8A968F">edit latency / token spend</text>
+      <text x="930" y="148" font-size="13.5" fill="#55645B">SEARCH-REPLACE patching</text>
+    </g>
+</svg>
